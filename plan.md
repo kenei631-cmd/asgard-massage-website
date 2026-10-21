@@ -79,6 +79,8 @@ The shared footer will use the higher-detail transparent master logo in its orig
 
 The supplied Steffen headshot will replace the text-only founder card on the team page. It will be converted once to an optimized, metadata-stripped WebP without source cropping, then used at the top of a third matching therapist-profile card. Steffen’s founder-and-owner copy, published license, and navy treatment remain distinct beneath the headshot, while the shared desktop and mobile grid continues to preserve readable cards.
 
+The supplied Lori Lynn headshot will replace the existing Lori profile image on the same team page. It will be converted once to an optimized, metadata-stripped WebP without source cropping; Lori’s existing role, published description, license, accessible alt text, and white profile-card treatment remain unchanged. The responsive image rule will retain a top-aligned, face-safe framing.
+
 ## Publication
 
 The `docs/` directory is validated before source is committed and deployed. Netlify hosts the staged static build. Existing `asgardmassage.com` DNS will not be changed until the owner separately approves the final cutover. At that cutover, Netlify will be assigned the domain, staging robots controls will be changed to allow crawling, the production sitemap will be submitted in Google Search Console, and the active business facts and integrations will be rechecked.
