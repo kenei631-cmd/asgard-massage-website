@@ -425,6 +425,19 @@ img { height: auto; }
 .inner-hero.service-hero .hero-review-divider { color: #9fc4d9; }
 .inner-hero.service-hero .hero-note { max-width: 42rem; margin: 1rem 0 0; color: #d9eafa; font-size: .87rem; }
 @media (max-width: 600px) { .inner-hero.service-hero .hero-offer { display: block; line-height: 1.5; }.inner-hero.service-hero .hero-offer span, .inner-hero.service-hero .hero-offer strong { display: block; }.inner-hero.service-hero .hero-review-proof { display: grid; justify-items: start; gap: .35rem; }.inner-hero.service-hero .hero-review-divider { display: none; } }
+/* Float and Infrared retain their service-specific actions on the approved light offer surface. */
+.inner-hero.service-hero.wellness-hero .hero-offer { margin: -.25rem 0 1.25rem; color: var(--navy); }
+.inner-hero.service-hero.wellness-hero .hero-offer span { color: var(--slate); }
+.inner-hero.service-hero.wellness-hero .hero-offer strong { color: var(--ocean); }
+.inner-hero.service-hero.wellness-hero .hero-actions { margin-bottom: .7rem; }
+.inner-hero.service-hero.wellness-hero .button-secondary { border-color: var(--ocean); background: white; color: var(--ocean); }
+.inner-hero.service-hero.wellness-hero .button-secondary:hover, .inner-hero.service-hero.wellness-hero .button-secondary:focus-visible { background: #eaf8fe; }
+.inner-hero.service-hero.wellness-hero .hero-review-proof { color: var(--slate); }
+.inner-hero.service-hero.wellness-hero .hero-review-source { color: var(--slate); }
+.inner-hero.service-hero.wellness-hero .hero-review-source:hover, .inner-hero.service-hero.wellness-hero .hero-review-source:focus-visible { color: var(--ocean); }
+.inner-hero.service-hero.wellness-hero .hero-review-stars { color: #c98600; }
+.inner-hero.service-hero.wellness-hero .hero-review-divider { color: #97a9b8; }
+.inner-hero.service-hero.wellness-hero .hero-note { color: var(--slate); }
 .reading-measure { max-width: 47rem; }
 .related-links { display: grid; gap: .8rem; margin-top: 1.5rem; }
 

@@ -91,6 +91,8 @@ Every dedicated service H1 will use a concise, service-inclusive tagline calibra
 
 Float Therapy and Infrared Sauna will no longer use empty single-column navy heroes on desktop. Float Therapy will use the verified Asgard float-tank photograph in a normal right-side hero figure with `contain` sizing so the tank remains intact at every breakpoint, replacing the former immediately-below duplicate tank panel. Infrared Sauna will use the existing CSS-only warm ambient/ring visual from the Services card as a clearly decorative right-side hero treatment, not an invented sauna or facility photograph. Both hero columns will stack cleanly on narrow screens and retain the established service offer, CTA, review, and location proof block.
 
+The Float Therapy and Infrared Sauna conversion panels will use the same light homepage CTA surface and sequence as the approved reference: muted service-specific offer label plus strong value, one filled primary action and one white outlined secondary action, followed by the linked Google/Mindbody proof row and local service-area line. Their actual availability-first offer wording and service-specific destinations remain unchanged; only the visual hierarchy and button treatment are normalized.
+
 ## Publication
 
 The `docs/` directory is validated before source is committed and deployed. Netlify hosts the staged static build. Existing `asgardmassage.com` DNS will not be changed until the owner separately approves the final cutover. At that cutover, Netlify will be assigned the domain, staging robots controls will be changed to allow crawling, the production sitemap will be submitted in Google Search Console, and the active business facts and integrations will be rechecked.
