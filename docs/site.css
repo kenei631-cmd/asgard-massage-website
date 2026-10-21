@@ -410,6 +410,7 @@ img { height: auto; }
 .inner-hero--single { grid-template-columns: minmax(0, 1fr); min-height: 0; }
 .inner-hero--single > div:first-child { max-width: min(46rem, 100%); }
 .inner-hero.service-hero > div:first-child { padding-top: 4.5rem; padding-bottom: 4.5rem; }
+.inner-hero.service-hero h1 { max-width: 14ch; text-wrap: balance; }
 .inner-hero.service-hero .service-hero-conversion { margin-top: 1.6rem; }
 .inner-hero.service-hero .hero-offer { display: inline-flex; flex-wrap: wrap; gap: .35rem; align-items: baseline; max-width: none; margin: 0 0 1.15rem; color: white; font-size: clamp(1.02rem, 1.4vw, 1.18rem); line-height: 1.35; }
 .inner-hero.service-hero .hero-offer span { color: #cbe4f3; }

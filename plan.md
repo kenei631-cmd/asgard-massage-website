@@ -87,6 +87,8 @@ The team page will use two optimized Emily assets with distinct purposes: a tran
 
 Every dedicated service hero—Wellness, Swedish, Deep Tissue, Sports, Prenatal, Medical, Float Therapy, and Infrared Sauna—will carry the homepage-style conversion block directly below its service description: a service-appropriate offer line, two clear actions, the distinct Google and Mindbody review signals, and the local service-area line. Standard massage pages will retain the verified first-visit one-hour massage offer with booking and gift-certificate actions. Prenatal and Medical Massage will preserve their call-first scheduling paths. Float Therapy will use current online-availability language with availability and call actions; Infrared Sauna will use current-details language with scheduler-availability and call actions. No unverified Float/Sauna price, session detail, or health claim will be introduced.
 
+Every dedicated service H1 will use a concise, service-inclusive tagline calibrated to remain at three lines or fewer across the responsive hero. A service-hero-only balanced 14ch headline measure will prevent the shared 11ch inner-hero rule from forcing unnecessary fourth lines, while still preserving a compact visual hierarchy and clear page topic for search engines.
+
 ## Publication
 
 The `docs/` directory is validated before source is committed and deployed. Netlify hosts the staged static build. Existing `asgardmassage.com` DNS will not be changed until the owner separately approves the final cutover. At that cutover, Netlify will be assigned the domain, staging robots controls will be changed to allow crawling, the production sitemap will be submitted in Google Search Console, and the active business facts and integrations will be rechecked.
