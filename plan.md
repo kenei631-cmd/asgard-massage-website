@@ -89,7 +89,7 @@ Every dedicated service hero—Wellness, Swedish, Deep Tissue, Sports, Prenatal,
 
 Every dedicated service H1 will use a concise, service-inclusive tagline calibrated to remain at three lines or fewer across the responsive hero. A service-hero-only balanced 14ch headline measure will prevent the shared 11ch inner-hero rule from forcing unnecessary fourth lines, while still preserving a compact visual hierarchy and clear page topic for search engines.
 
-Float Therapy and Infrared Sauna will no longer use empty single-column navy heroes on desktop. Float Therapy will use the verified Asgard float-tank photograph in a normal right-side hero figure with `contain` sizing so the tank remains intact at every breakpoint. Infrared Sauna will use the existing CSS-only warm ambient/ring visual from the Services card as a clearly decorative right-side hero treatment, not an invented sauna or facility photograph. Both hero columns will stack cleanly on narrow screens and retain the established service offer, CTA, review, and location proof block.
+Float Therapy and Infrared Sauna will no longer use empty single-column navy heroes on desktop. Float Therapy will use the verified Asgard float-tank photograph in a normal right-side hero figure with `contain` sizing so the tank remains intact at every breakpoint, replacing the former immediately-below duplicate tank panel. Infrared Sauna will use the existing CSS-only warm ambient/ring visual from the Services card as a clearly decorative right-side hero treatment, not an invented sauna or facility photograph. Both hero columns will stack cleanly on narrow screens and retain the established service offer, CTA, review, and location proof block.
 
 ## Publication
 
