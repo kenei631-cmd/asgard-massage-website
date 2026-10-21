@@ -93,6 +93,8 @@ Float Therapy and Infrared Sauna will no longer use empty single-column navy her
 
 The Float Therapy and Infrared Sauna conversion panels will use the same light homepage CTA surface and sequence as the approved reference: muted service-specific offer label plus strong value, one filled primary action and one white outlined secondary action, followed by the linked Google/Mindbody proof row and local service-area line. Their actual availability-first offer wording and service-specific destinations remain unchanged; only the visual hierarchy and button treatment are normalized.
 
+All eight dedicated service pages will use the current home-title service-area sequence—Arlington, Marysville, Smokey Point, and Stanwood, WA—in a unique service-first `<title>`, matching Open Graph/Twitter title, natural local meta description, and WebPage schema name/description. Each page will expose a `Service` entity as the WebPage `mainEntity`, with exact `areaServed` City/Place entries for the same four communities. This is service-page local relevance and AEO entity alignment only; it does not create thin city pages or make unsupported local outcome claims.
+
 ## Publication
 
 The `docs/` directory is validated before source is committed and deployed. Netlify hosts the staged static build. Existing `asgardmassage.com` DNS will not be changed until the owner separately approves the final cutover. At that cutover, Netlify will be assigned the domain, staging robots controls will be changed to allow crawling, the production sitemap will be submitted in Google Search Console, and the active business facts and integrations will be rechecked.
