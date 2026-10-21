@@ -107,6 +107,13 @@ img { height: auto; }
   object-position: center;
   background: var(--mist);
 }
+/* Team-profile portraits use safe padding and contain sizing so full shoulders remain visible. */
+.therapist-profile { display: flex; flex-direction: column; height: 100%; }
+.therapist-profile > div { display: flex; flex: 1 1 auto; flex-direction: column; }
+.therapist-profile .license { margin-top: auto; padding-top: 1rem; }
+.therapist-profile-image > img { display: block; flex: 0 0 auto; width: 100%; height: clamp(19rem, 24vw, 22rem); box-sizing: border-box; padding: .85rem 1.1rem .75rem; object-fit: contain; object-position: center bottom; background: var(--mist); }
+@media (max-width: 960px) { .therapist-profile--steffen { grid-column: span 2; }.therapist-profile-image > img { height: clamp(20rem, 42vw, 24rem); } }
+@media (max-width: 760px) { .therapist-profile--steffen { grid-column: auto; }.therapist-profile-image > img { height: clamp(18rem, 70vw, 22rem); padding: .9rem 1.25rem .8rem; } }
 .section-membership-callout {
   grid-template-columns: minmax(0, 1fr) minmax(14rem, .42fr);
   gap: clamp(2rem, 6vw, 6rem);
