@@ -224,11 +224,12 @@ img { height: auto; }
 .plan-photo--membership { --photo-focus-desktop: center center; --photo-focus-mobile: center center; }
 .membership-photo {
   width: min(100%, 24rem);
-  min-height: 16rem;
+  min-height: 0;
+  aspect-ratio: 4 / 3;
   justify-self: end;
   border-radius: 1rem 1rem 1rem .2rem;
 }
-.membership-photo--regular-care { --photo-focus-desktop: center center; --photo-focus-mobile: center center; }
+.membership-photo--regular-care { --photo-focus-desktop: 78% center; --photo-focus-mobile: 72% center; }
 .gift-card-photo {
   min-height: 20rem;
   border-radius: 1.25rem;
@@ -333,8 +334,8 @@ img { height: auto; }
 /* Homepage offer and passive review-proof treatment. */
 .hero-offer { display: inline-flex; flex-wrap: wrap; gap: .35rem; align-items: baseline; margin: -.25rem 0 1.25rem; color: var(--navy); font-size: clamp(1.02rem, 1.4vw, 1.18rem); line-height: 1.35; }.hero-offer span { color: var(--slate); }.hero-offer strong { color: var(--ocean); font-weight: 800; }
 .hero-actions { margin-bottom: .7rem; }
-.hero-review-proof { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: .3rem; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--slate); box-shadow: none; font-size: .8rem; line-height: 1.35; }.hero-review-stars { color: #c98600; font-size: .83rem; letter-spacing: .035em; white-space: nowrap; }.hero-review-rating { color: var(--slate); font-weight: 700; }.hero-review-divider { color: #97a9b8; }.hero-review-link { color: var(--slate); font-weight: 650; text-decoration: underline; text-decoration-color: #b6c7d4; text-decoration-thickness: 1px; text-underline-offset: .16em; transition: color .2s, text-decoration-color .2s; }.hero-review-link:hover, .hero-review-link:focus-visible { color: var(--ocean); text-decoration-color: currentColor; }
-@media (max-width: 600px) { .hero-offer { display: block; line-height: 1.5; }.hero-offer span, .hero-offer strong { display: block; }.hero-review-proof { gap: .25rem; } }
+.hero-review-proof { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--slate); box-shadow: none; font-size: .8rem; line-height: 1.35; }.hero-review-source { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: .28rem; color: var(--slate); text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 1px; text-underline-offset: .18em; transition: color .2s, text-decoration-color .2s; }.hero-review-source:hover, .hero-review-source:focus-visible { color: var(--ocean); text-decoration-color: currentColor; }.hero-review-stars { color: #c98600; font-size: .83rem; letter-spacing: .035em; white-space: nowrap; }.hero-review-rating { color: inherit; font-weight: 700; }.hero-review-count { color: inherit; font-weight: 560; }.hero-review-divider { color: #97a9b8; }
+@media (max-width: 600px) { .hero-offer { display: block; line-height: 1.5; }.hero-offer span, .hero-offer strong { display: block; }.hero-review-proof { display: grid; justify-items: start; gap: .35rem; }.hero-review-divider { display: none; } }
 
 
 /* Visitor-triggered email reveal: no full address is present in static public markup. */
