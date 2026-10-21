@@ -229,7 +229,8 @@ img { height: auto; }
   justify-self: end;
   border-radius: 1rem 1rem 1rem .2rem;
 }
-.membership-photo--regular-care { --photo-focus-desktop: 78% center; --photo-focus-mobile: 72% center; }
+.membership-photo--studio { --photo-focus-desktop: center center; --photo-focus-mobile: center center; }
+.team-tease-image--founders img { object-position: center 48%; }
 .gift-card-photo {
   min-height: 20rem;
   border-radius: 1.25rem;
