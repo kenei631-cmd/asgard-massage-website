@@ -89,6 +89,8 @@ Every dedicated service hero—Wellness, Swedish, Deep Tissue, Sports, Prenatal,
 
 Every dedicated service H1 will use a concise, service-inclusive tagline calibrated to remain at three lines or fewer across the responsive hero. A service-hero-only balanced 14ch headline measure will prevent the shared 11ch inner-hero rule from forcing unnecessary fourth lines, while still preserving a compact visual hierarchy and clear page topic for search engines.
 
+Float Therapy and Infrared Sauna will no longer use empty single-column navy heroes on desktop. Float Therapy will use the verified Asgard float-tank photograph in a normal right-side hero figure with `contain` sizing so the tank remains intact at every breakpoint. Infrared Sauna will use the existing CSS-only warm ambient/ring visual from the Services card as a clearly decorative right-side hero treatment, not an invented sauna or facility photograph. Both hero columns will stack cleanly on narrow screens and retain the established service offer, CTA, review, and location proof block.
+
 ## Publication
 
 The `docs/` directory is validated before source is committed and deployed. Netlify hosts the staged static build. Existing `asgardmassage.com` DNS will not be changed until the owner separately approves the final cutover. At that cutover, Netlify will be assigned the domain, staging robots controls will be changed to allow crawling, the production sitemap will be submitted in Google Search Console, and the active business facts and integrations will be rechecked.

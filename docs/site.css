@@ -439,6 +439,8 @@ img { height: auto; }
   min-height: 0;
   object-fit: contain !important;
 }
+.inner-hero-art--sauna { min-height: 26rem; border-left: 1px solid rgba(255, 255, 255, .15); }
+@media (max-width: 760px) { .inner-hero-art--sauna { min-height: 18rem; border-top: 1px solid rgba(255, 255, 255, .15); border-left: 0; } }
 
 /* Desktop Services mega menu. The mobile/tablet Services link remains direct. */
 @media (min-width: 961px) {
