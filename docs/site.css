@@ -574,3 +574,6 @@ img { height: auto; }
   .nav-services > a { display: block; padding: .75rem 0; }
   .nav-services > a::after { display: none; }
 }
+
+/* Intentional two-line homepage decision headline. */
+.split-heading h2.body-carrying-heading { max-width: 22ch; text-wrap: balance; }

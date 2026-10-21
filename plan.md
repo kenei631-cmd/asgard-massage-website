@@ -97,6 +97,8 @@ All eight dedicated service pages will use the current home-title service-area s
 
 All visitor-facing copy must read as evergreen Asgard Massage copy. No public page may describe another “live site,” staging source, current published roster, or a future production launch. When availability, therapist fit, or appointment details can change, use direct studio-led guidance such as calling the studio for the current fit or appointment options.
 
+The homepage decision-section headline “Your body has been carrying a lot.” will use an intentional semantic break after “been” and a section-scoped wider measure, rendering as “Your body has been” / “carrying a lot.” at the approved viewport without changing other homepage or service headings.
+
 ## Publication
 
 The `docs/` directory is validated before source is committed and deployed. Netlify hosts the staged static build. Existing `asgardmassage.com` DNS will not be changed until the owner separately approves the final cutover. At that cutover, Netlify will be assigned the domain, staging robots controls will be changed to allow crawling, the production sitemap will be submitted in Google Search Console, and the active business facts and integrations will be rechecked.
