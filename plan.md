@@ -95,6 +95,8 @@ The Float Therapy and Infrared Sauna conversion panels will use the same light h
 
 All eight dedicated service pages will use the current home-title service-area sequence—Arlington, Marysville, Smokey Point, and Stanwood, WA—in a unique service-first `<title>`, matching Open Graph/Twitter title, natural local meta description, and WebPage schema name/description. Each page will expose a `Service` entity as the WebPage `mainEntity`, with exact `areaServed` City/Place entries for the same four communities. This is service-page local relevance and AEO entity alignment only; it does not create thin city pages or make unsupported local outcome claims.
 
+All visitor-facing copy must read as evergreen Asgard Massage copy. No public page may describe another “live site,” staging source, current published roster, or a future production launch. When availability, therapist fit, or appointment details can change, use direct studio-led guidance such as calling the studio for the current fit or appointment options.
+
 ## Publication
 
 The `docs/` directory is validated before source is committed and deployed. Netlify hosts the staged static build. Existing `asgardmassage.com` DNS will not be changed until the owner separately approves the final cutover. At that cutover, Netlify will be assigned the domain, staging robots controls will be changed to allow crawling, the production sitemap will be submitted in Google Search Console, and the active business facts and integrations will be rechecked.
