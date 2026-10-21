@@ -211,7 +211,7 @@ img { height: auto; }
   object-fit: cover;
   object-position: var(--photo-focus-desktop, center center);
 }
-.inner-hero-photo--about { --photo-focus-desktop: center 26%; --photo-focus-mobile: center 22%; }
+.inner-hero-photo--about { --photo-focus-desktop: center 45%; --photo-focus-mobile: center 42%; }
 .inner-hero-photo--contact { --photo-focus-desktop: center center; --photo-focus-mobile: center center; }
 .inner-hero-photo--wellness { --photo-focus-desktop: center center; --photo-focus-mobile: center center; }
 .inner-hero-photo--reviews { --photo-focus-desktop: center center; --photo-focus-mobile: center center; }
