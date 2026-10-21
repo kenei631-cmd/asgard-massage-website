@@ -99,6 +99,8 @@ All visitor-facing copy must read as evergreen Asgard Massage copy. No public pa
 
 The homepage decision-section headline “Your body has been carrying a lot.” will use an intentional semantic break after “been” and a section-scoped wider measure, rendering as “Your body has been” / “carrying a lot.” at the approved viewport without changing other homepage or service headings.
 
+The desktop-only Services menu will use a compact, centered two-column panel rather than the oversized left promo card plus service columns. A brief Services/overview row will sit above separated Massage Care and Wellness Options lists. The panel will have a viewport-safe width and maximum height with scrolling only when necessary, preventing horizontal clipping or a short-viewport cutoff. At tablet and mobile sizes, the mega panel remains hidden and Services stays a normal direct navigation link.
+
 ## Publication
 
 The `docs/` directory is validated before source is committed and deployed. Netlify hosts the staged static build. Existing `asgardmassage.com` DNS will not be changed until the owner separately approves the final cutover. At that cutover, Netlify will be assigned the domain, staging robots controls will be changed to allow crawling, the production sitemap will be submitted in Google Search Console, and the active business facts and integrations will be rechecked.
