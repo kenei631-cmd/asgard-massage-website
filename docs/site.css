@@ -576,4 +576,4 @@ img { height: auto; }
 }
 
 /* Intentional two-line homepage decision headline. */
-.split-heading h2.body-carrying-heading { max-width: 22ch; text-wrap: balance; }
+.start-heading h2.body-carrying-heading { max-width: 22ch; text-wrap: balance; }
