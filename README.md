@@ -58,12 +58,15 @@ The canonical inventory now includes 18 pages, with `/float-therapy-infrared-sau
 
 Only authentic Asgard photos are used. Optimized tank and reception derivatives preserve their source dimensions and omit metadata. The 457 × 342 tank photograph is contained without enlargement; sauna visuals are decorative, not representations of the actual equipment. Owner-confirmed equipment, prices, durations, inclusions, preparation policies, and authentic sauna photography can be added later without rebuilding the site.
 
+The combined destination loads `docs/wellness-destination.css` after the shared stylesheet. Every design selector is scoped to `main.wellness-design`, so its visual hero, section navigation, merged overviews, tighter spacing, and navy combined-visit feature do not change other pages or shared header/footer styling. The tank appears once in the hero, with its natural dimensions preserved; reception photography supports the first-visit guide. All fifteen FAQs, existing SEO metadata/schema, and booking destinations remain intact.
+
 To update shared navigation and check the static release, run from the repository root:
 
 ```powershell
 node scripts/update-navigation.mjs .
 node scripts/validate-site.mjs .
 node scripts/check-structure.mjs .
+node scripts/check-wellness-design.mjs .
 ```
 
 The checks preserve the 18 canonical URLs, local Service metadata, combined CollectionPage/ItemList schema, sitemap, redirects, staging crawl block, protected email markup, logo treatment, and existing massage offers. They do not replace rendered responsive or booking-platform checks.
