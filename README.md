@@ -68,6 +68,7 @@ node scripts/validate-site.mjs .
 node scripts/check-structure.mjs .
 node scripts/check-wellness-design.mjs .
 node scripts/check-care-refinements.mjs .
+node scripts/check-membership-benefits.mjs .
 ```
 
 The checks preserve the 18 canonical URLs, local Service metadata, combined CollectionPage/ItemList schema, sitemap, redirects, staging crawl block, protected email markup, logo treatment, and existing massage offers. They do not replace rendered responsive or booking-platform checks.
@@ -75,6 +76,8 @@ The checks preserve the 18 canonical URLs, local Service metadata, combined Coll
 ## Care discovery and membership
 
 The homepage introduces Massage, Float Therapy, and Infrared Sauna in that order beneath the hero. The first-visit offer is a 60-minute massage at the $115 member rate; the owner confirmed the standard 60-minute rate is $145 on December 18, 2026. Massage Membership is $115 per month and includes one 60-minute massage, with month-to-month flexibility and eligible unused-session rollover. Float Membership remains a separate telephone inquiry until its pricing and inclusions are confirmed. Recurring appointment schedules are arranged separately and remain subject to availability.
+
+The membership page explains those confirmed benefits in four visual blocks before the plan options, followed by six native expandable membership FAQs. The presentation takes a benefit-first approach without copying another provider's policies: no one-year rollover, shared membership, nationwide access, unlimited extra sessions, or cancel-anytime terms are promised. `check-membership-benefits.mjs` validates the additions and can compare the page with a private committed baseline directory to confirm that existing content remains intact.
 
 `docs/care-refinements.css` loads after shared styling on the homepage and membership page, and after the existing wellness design layer on the combined guide. Its selectors stay scoped to `.care-refinements` or `.wellness-design`. Authentic photographs, shared navigation, approved H1s, service FAQs, booking destinations, and protected email behavior remain unchanged.
 
