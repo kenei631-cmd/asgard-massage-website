@@ -1,0 +1,2 @@
+/
+  Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval' https://app.locbox.com https://ajax.googleapis.com; img-src 'self' data: https://cdn.hownd.com https://hownd-campaignimages.s3.us-west-2.amazonaws.com https://app.locbox.com; connect-src 'self' https://app.locbox.com;

@@ -67,6 +67,19 @@ node scripts/update-navigation.mjs .
 node scripts/validate-site.mjs .
 node scripts/check-structure.mjs .
 node scripts/check-wellness-design.mjs .
+node scripts/check-care-refinements.mjs .
 ```
 
 The checks preserve the 18 canonical URLs, local Service metadata, combined CollectionPage/ItemList schema, sitemap, redirects, staging crawl block, protected email markup, logo treatment, and existing massage offers. They do not replace rendered responsive or booking-platform checks.
+
+## Care discovery and membership
+
+The homepage introduces Massage, Float Therapy, and Infrared Sauna in that order beneath the hero. The first-visit offer is a 60-minute massage at the $115 member rate; the owner confirmed the standard 60-minute rate is $145 on December 18, 2026. Massage Membership is $115 per month and includes one 60-minute massage, with month-to-month flexibility and eligible unused-session rollover. Float Membership remains a separate telephone inquiry until its pricing and inclusions are confirmed. Recurring appointment schedules are arranged separately and remain subject to availability.
+
+`docs/care-refinements.css` loads after shared styling on the homepage and membership page, and after the existing wellness design layer on the combined guide. Its selectors stay scoped to `.care-refinements` or `.wellness-design`. Authentic photographs, shared navigation, approved H1s, service FAQs, booking destinations, and protected email behavior remain unchanged.
+
+The homepage restores the exact Locbox/FetchRev plugin recovered from the existing business website, once near the end of the body. The provider controls its campaigns and offer content. Because that legacy plugin also embeds Facebook tracking, `docs/_headers` applies a homepage-only Content-Security-Policy that allows the plugin, its jQuery dependency, and Hownd imagery but excludes Facebook scripts, images, and connections. The original jQuery 1.11 integration requires inline-script and string-evaluation compatibility; those exceptions are confined to the homepage and do not reopen blocked network hosts. Ordinary gift-purchase links remain available. A simple Python preview does not apply Netlify response headers; verify this policy and popup behavior on a header-aware preview and the Netlify release.
+
+`gift-provider.css` and `gift-provider.js` load only on the homepage. They keep the account-specific modal within the viewport, expose a visible keyboard-accessible close control, support Escape and trapped Tab navigation, and restore focus after closing. They do not replace the provider script, modify campaign prices, change purchase URLs, or add tracking. The Hownd image CDN's observed S3 redirect is explicitly allowed by the homepage image policy.
+
+`check-care-refinements.mjs` validates the new content, scoped CSS, provider integration, and response policy. Its optional baseline-directory argument also checks preservation against previously committed page HTML; private comparison files do not belong in this repository.

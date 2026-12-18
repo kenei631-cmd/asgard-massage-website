@@ -2,7 +2,7 @@ import {readFile} from 'node:fs/promises';
 import {join} from 'node:path';
 const project=process.argv[2];
 if(!project)throw new Error('Usage: node scripts/check-wellness-design.mjs <project-root> [baseline-html]');
-const html=await readFile(join(project,'docs','float-therapy-infrared-sauna','index.html'),'utf8');
+const html=(await readFile(join(project,'docs','float-therapy-infrared-sauna','index.html'),'utf8')).replaceAll('\r\n','\n');
 const css=await readFile(join(project,'docs','wellness-destination.css'),'utf8');
 const errors=[];
 const assert=(condition,message)=>{if(!condition)errors.push(message);};
@@ -24,7 +24,9 @@ const steps=html.match(/<ol class="wellness-steps">[^]*?<\/ol>/)?.[0]||'';
 assert((steps.match(/<li>/g)||[]).length===5,'Five-step first-float guide changed');
 const hero=html.match(/<section class="wellness-destination-hero">[^]*?<\/section>/)?.[0]||'';
 assert(hero.indexOf('wellness-hero-tank')>hero.indexOf('hero-actions'),'Hero photo must follow booking actions in DOM');
-assert(hero.indexOf('wellness-hero-details')>hero.indexOf('wellness-hero-tank'),'Mobile booking details must follow authentic photo');
+assert(hero.indexOf('wellness-hero-details')>hero.indexOf('wellness-hero-tank'),'Location details must follow authentic photo');
+assert(hero.indexOf('booking-guidance')>hero.indexOf('hero-actions')&&hero.indexOf('booking-guidance')<hero.indexOf('wellness-hero-tank'),'Booking guidance must follow actions before the photo');
+assert(hero.indexOf('wellness-review-links')>hero.indexOf('booking-guidance')&&hero.indexOf('wellness-review-links')<hero.indexOf('wellness-hero-tank'),'Review links must follow guidance before the photo');
 assert((html.match(/src="[^\"]*asgard-float-therapy-optimized.webp"/g)||[]).length===1,'Tank photo should appear once');
 assert(hero.includes('width="457" height="342"'),'Tank dimensions changed');
 assert(html.includes('wellness-visit-photo'),'Reception missing from first-visit context');
@@ -55,7 +57,7 @@ assert(!/\b(?:site-header|site-nav|footer-brand|site-footer)\b/.test(clean),'Des
 assert(/457(?:px)?/.test(clean),'Natural-size tank cap missing');
 assert(/focus-visible/.test(clean),'Keyboard focus treatment missing');
 if(process.argv[3]){
- const previous=await readFile(process.argv[3],'utf8');
+ const previous=(await readFile(process.argv[3],'utf8')).replaceAll('\r\n','\n');
  for(const pattern of [/<header\b[^]*?<\/header>/,/<footer\b[^]*?<\/footer>/,/<script type="application\/ld\+json">[^]*?<\/script>/])assert(html.match(pattern)?.[0]===previous.match(pattern)?.[0],'Shared chrome or JSON-LD changed');
  const details=s=>[...s.matchAll(/<details\b[^]*?<\/details>/g)].map(m=>m[0]).join('\n');
  assert(details(html)===details(previous),'Original FAQ text changed');
