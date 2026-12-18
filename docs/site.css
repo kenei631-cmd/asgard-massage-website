@@ -503,3 +503,54 @@ img { height: auto; }
 
 /* Intentional two-line homepage decision headline. */
 .start-heading h2.body-carrying-heading { max-width: 22ch; text-wrap: balance; }
+
+/* Float & Sauna destination: the existing Asgard palette, with warmer accents for heat. */
+.wellness-destination-hero { padding: clamp(3rem, 6vw, 5rem) max(1.25rem, calc((100% - var(--max)) / 2)); background: linear-gradient(125deg, #f7fbfe, #e3f2fa); }
+.wellness-destination-inner { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: clamp(2rem, 5vw, 4rem); }
+.wellness-destination-copy h1 { max-width: 22ch; font-size: clamp(2.3rem, 3.8vw, 3.75rem); line-height: 1.1; text-wrap: balance; }
+.wellness-destination-copy > p:not(.eyebrow) { max-width: 38rem; font-size: 1.05rem; }
+.wellness-destination-copy .wellness-lead { color: var(--navy); font-size: 1.18rem; font-weight: 650; }
+.wellness-destination-copy .service-hero-conversion { margin-top: 1.65rem; }
+.wellness-destination-copy .hero-note { font-size: .84rem; }
+.wellness-studio-photo { width: 100%; max-width: 680px; margin: 0; overflow: hidden; border-radius: 1.2rem 1.2rem 0 1.2rem; background: white; box-shadow: var(--shadow); }
+.wellness-studio-photo img { width: 100%; height: auto; object-fit: contain; }
+.wellness-studio-photo figcaption, .wellness-tank-photo figcaption { padding: .8rem 1rem; color: var(--slate); font-size: .8rem; }
+.booking-guidance { max-width: 43rem; margin-top: .9rem; color: var(--slate); font-size: .85rem; line-height: 1.55; }
+.wellness-review-links { display: flex; flex-wrap: wrap; gap: .35rem .9rem; margin-top: 1rem; color: var(--slate); font-size: .8rem; }
+.wellness-review-links > span { font-weight: 650; }.wellness-review-links a { text-decoration: underline; text-underline-offset: .2em; }
+.wellness-choice-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; }
+.wellness-choice { position: relative; padding: clamp(1.6rem, 3vw, 2.5rem); display: flex; flex-direction: column; align-items: flex-start; border: 1px solid var(--line); border-radius: 0 1rem 1rem 1rem; background: var(--pale); }
+.wellness-choice--warm { background: #faf3eb; border-color: #e9dacb; }.wellness-choice h3 { font-size: clamp(1.45rem, 2.25vw, 2rem); }
+.wellness-choice-mark { color: var(--ocean); margin-bottom: 1.6rem; font-size: .8rem; font-weight: 800; }.wellness-choice .text-link { margin-top: auto; padding-top: .5rem; }
+.wellness-story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.wellness-story > div:first-child { max-width: 39rem; }.wellness-story h2 { max-width: 18ch; }.wellness-story .button-row { margin-top: 1.7rem; }
+.wellness-tank-photo { width: min(100%, 457px); justify-self: center; margin: 0; border: 1px solid var(--line); border-radius: .75rem; overflow: hidden; background: var(--pale); }
+.wellness-tank-photo img { width: 100%; height: auto; object-fit: contain; }
+.wellness-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 2rem); }
+.wellness-highlights article { padding: 1.5rem 0; border-top: 2px solid #8ac3e2; }.wellness-highlights article > span { display: block; margin-bottom: 1.35rem; color: var(--ocean); font-size: .8rem; font-weight: 800; }.wellness-highlights h3 { font-size: 1.2rem; }.wellness-highlights p { margin-bottom: 0; }
+.wellness-education .section-heading { max-width: 45rem; }
+.wellness-first-visit { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: clamp(2rem, 7vw, 6rem); }.wellness-first-visit > div { max-width: 32rem; }
+.wellness-steps { padding: 0; margin: 0; list-style: none; counter-reset: wellness-step; display: grid; gap: 1.2rem; }
+.wellness-steps li { position: relative; counter-increment: wellness-step; padding: .15rem 0 1.2rem 3.6rem; border-bottom: 1px solid var(--line); }
+.wellness-steps li::before { content: counter(wellness-step, decimal-leading-zero); position: absolute; top: 0; left: 0; width: 2.5rem; height: 2.5rem; display: grid; place-items: center; border: 1px solid #a4cde3; border-radius: 50%; color: var(--ocean); font-weight: 800; font-size: .8rem; }
+.wellness-steps h3 { font-size: 1.15rem; margin-bottom: .4rem; }.wellness-steps p { margin-bottom: 0; font-size: .97rem; }
+.wellness-prep { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }.wellness-prep article { padding: 1.7rem; border: 1px solid var(--line); border-radius: .6rem; background: white; }.wellness-prep h3 { font-size: 1.15rem; }.wellness-prep p { margin-bottom: 0; font-size: .95rem; }
+.wellness-heat-panel { min-height: 24rem; position: relative; border-radius: 0 1.2rem 1.2rem 1.2rem; }
+.wellness-link-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }.wellness-link-bar strong { color: var(--navy); }.wellness-link-bar p { flex: 1 1 24rem; margin: 0; }
+.wellness-combination { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); align-items: center; gap: clamp(2rem, 5vw, 4rem); background: linear-gradient(125deg, #dceef8, #f4f9fc); }
+.wellness-combination-copy { max-width: 37rem; }.wellness-combination-copy .button { margin-top: .6rem; }
+.wellness-combination-graphic { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
+.wellness-combination-tile { min-height: 16rem; padding: clamp(1.1rem, 2.4vw, 2rem); display: flex; flex-direction: column; justify-content: flex-end; border: 1px solid #bdd8e8; border-radius: .8rem; background: linear-gradient(145deg, #fff, #c9e7f6); }.wellness-combination-tile--heat { background: linear-gradient(145deg, #fff8f0, #ecd3b5); border-color: #e2c9ac; }.wellness-combination-tile > span { margin-bottom: auto; color: var(--navy); font-size: .8rem; font-weight: 800; }.wellness-combination-tile h3 { font-size: 2rem; }.wellness-combination-tile p { margin: 0; color: #41516a; font-size: .9rem; }
+.wellness-faq-section { background: var(--mist); }.wellness-faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 2rem; }.wellness-faq-grid > div > h3 { margin-bottom: 1.2rem; color: var(--ocean); font-size: 1.35rem; }.wellness-faq-action { margin: 1.5rem 0 0; }
+.wellness-related .section-heading { max-width: 49rem; }.wellness-final-call { color: white; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+.wellness-home-feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .75fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; background: #f5fafc; }.wellness-home-feature > div { max-width: 39rem; }
+.wellness-hub-link { margin: 2.25rem 0 0; text-align: center; }
+/* The small tank image must not become a full-width, enlarged facility hero. */
+.inner-hero-photo--float { display: grid; place-items: center; padding: clamp(1.1rem, 3vw, 2rem); box-shadow: none; background: linear-gradient(145deg, #d2eaf7, #edf7fc); }
+.inner-hero-photo--float > img { width: min(100%, 457px); height: auto !important; min-height: 0; border-radius: .65rem; box-shadow: var(--shadow); }
+.wellness-option-photo img { width: min(100%, 457px); height: auto; max-height: 100%; }
+.inner-hero.service-hero .booking-guidance, .inner-hero.service-hero .wellness-review-caption { margin-top: .85rem; font-size: .83rem; line-height: 1.5; }
+:target { scroll-margin-top: 6rem; }.wellness-faq-grid summary:focus-visible, .wellness-destination-hero a:focus-visible { outline: 3px solid var(--wave); outline-offset: 4px; }
+@media (max-width: 960px) { .wellness-destination-inner { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 1.6rem; }.wellness-destination-copy h1 { font-size: clamp(2rem, 4vw, 2.75rem); }.wellness-story, .wellness-combination { gap: 2rem; }.wellness-prep { grid-template-columns: 1fr; }.wellness-prep article { padding: 1.4rem; } }
+@media (max-width: 760px) { .wellness-destination-inner, .wellness-choice-grid, .wellness-story, .wellness-first-visit, .wellness-combination, .wellness-faq-grid, .wellness-home-feature { grid-template-columns: 1fr; }.wellness-destination-copy h1 { font-size: clamp(2rem, 7.8vw, 2.9rem); }.wellness-studio-photo { max-width: 34rem; justify-self: center; }.wellness-highlights { grid-template-columns: 1fr; gap: .7rem; }.wellness-highlights article { padding: 1.2rem 0; }.wellness-highlights article > span { margin-bottom: .8rem; }.wellness-heat-panel { min-height: 18rem; }.wellness-combination-tile { min-height: 12rem; }.wellness-link-bar { align-items: flex-start; flex-direction: column; gap: 1rem; }.wellness-link-bar p { flex: 0 1 auto; }.wellness-destination-copy .hero-actions .button { flex: 1 1 12rem; }.wellness-home-feature .wellness-tank-photo { justify-self: start; }.inner-hero-photo--float { min-height: 0; padding: 1.4rem; } }
+@media (max-width: 360px) { .wellness-combination-graphic { gap: .6rem; }.wellness-combination-tile { padding: 1rem; }.wellness-combination-tile h3 { font-size: 1.7rem; }.wellness-destination-copy h1 { font-size: 1.95rem; } }

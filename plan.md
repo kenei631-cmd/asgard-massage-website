@@ -104,3 +104,13 @@ The desktop-only Services menu will use a compact, centered two-column panel rat
 ## Publication
 
 The `docs/` directory is validated before source is committed and deployed. Netlify hosts the staged static build. Existing `asgardmassage.com` DNS will not be changed until the owner separately approves the final cutover. At that cutover, Netlify will be assigned the domain, staging robots controls will be changed to allow crawling, the production sitemap will be submitted in Google Search Console, and the active business facts and integrations will be rechecked.
+
+## Approved Float & Sauna expansion — December 18, 2026
+
+The owner approved implementation of the expansion strategy. Continue the existing plain static GitHub/Netlify site; do not replace its hosting or change the business-domain DNS. Add `/float-therapy-infrared-sauna/` as an eighteenth, self-canonical CollectionPage introducing both services and referencing the two existing Service entities. Keep the individual pages distinct and self-canonical, with their approved service-first local titles, fuller education, practical first-visit guides, and native expandable FAQs.
+
+Use the requested combined heading, two equal service choices, original experience-led copy, a five-step first-float guide, sauna comparison and visit guide, a visually distinct combination inquiry, the eight Float and seven Sauna FAQs, and service-specific availability actions. Until supported separate booking destinations are verified, explain that visitors select the appropriate category within the existing Mindbody scheduler. Coordinate combinations by telephone; do not promise same-day availability, a sauna-first order, or a package.
+
+Use authentic available images only. The small float tank photograph must remain contained at no more than its natural width; use the actual reception for studio context. Keep sauna artwork explicitly decorative until an authentic sauna photograph is supplied. No invented prices, durations, temperature ranges, equipment, inclusions, privacy rules, preparation policies, or health outcomes enter public copy. Missing business details belong in a private worksheet outside `docs`.
+
+Connect the combined page from a homepage feature, equal Services cards, the compact desktop Wellness Options menu, individual pages, and relevant massage/membership content. Preserve the mobile direct Services link, human-triggered email reveal, full-color footer logo, no-crop portraits, existing massage offer, sitemap/redirect conventions, and staging crawl block. Validate the eighteen-page release and attempt current-platform responsive review before source synchronization and Netlify review deployment.

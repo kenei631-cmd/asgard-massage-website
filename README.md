@@ -13,6 +13,7 @@ The published content is directory-based and uses one preferred trailing-slash U
 - /sports-massage/
 - /prenatal-massage/
 - /swedish-massage/
+- /float-therapy-infrared-sauna/
 - /float-therapy/
 - /infrared-sauna/
 - /medical-massage/
@@ -50,3 +51,19 @@ This project has no package or build dependency. The declared site routes are av
 netlify.toml deploys the dedicated docs/ public directory with safe baseline security headers and cache directives. The staging site intentionally uses Disallow: / in robots.txt so that the Netlify subdomain does not compete with the intended production origin.
 
 Do not point asgardmassage.com to Netlify without the owner’s separate approval. At production cutover, confirm live business facts and integrations, assign the custom domain, replace the staging robots file with an allow-crawl policy and production sitemap declaration, validate redirect behavior, and submit https://asgardmassage.com/sitemap.xml in Google Search Console.
+
+## Float & Sauna expansion
+
+The canonical inventory now includes 18 pages, with `/float-therapy-infrared-sauna/` as a combined wellness destination. Float Therapy and Infrared Sauna retain separate self-canonical service pages. All three include static education, native expandable FAQs, related-service links, and the existing Mindbody scheduler with clear category-selection guidance. Combined visits are coordinated by phone rather than advertised as an unconfirmed package.
+
+Only authentic Asgard photos are used. Optimized tank and reception derivatives preserve their source dimensions and omit metadata. The 457 × 342 tank photograph is contained without enlargement; sauna visuals are decorative, not representations of the actual equipment. Owner-confirmed equipment, prices, durations, inclusions, preparation policies, and authentic sauna photography can be added later without rebuilding the site.
+
+To update shared navigation and check the static release, run from the repository root:
+
+```powershell
+node scripts/update-navigation.mjs .
+node scripts/validate-site.mjs .
+node scripts/check-structure.mjs .
+```
+
+The checks preserve the 18 canonical URLs, local Service metadata, combined CollectionPage/ItemList schema, sitemap, redirects, staging crawl block, protected email markup, logo treatment, and existing massage offers. They do not replace rendered responsive or booking-platform checks.
